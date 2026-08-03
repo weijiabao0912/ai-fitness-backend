@@ -1,0 +1,6 @@
+a = float(input("请输入第一个数："))
+b = float(input("请输入第二个数；"))
+print (f"两个数字的和为{a + b}")
+print (f"两个数字的差为{a - b}")
+print (f"两个数字的商为{a / b}")
+print (f"两个数字的积为{a * b}")
